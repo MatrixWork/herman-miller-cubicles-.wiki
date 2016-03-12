@@ -1,4 +1,5 @@
 ![Used Office Furniture](http://ic.pics.livejournal.com/matrixwork/77534482/2178/2178_800.jpg)
+
 These are the volatile times; the economy is taking unexpected twists and turns making it imperative for businesses to make the smart choices when it comes to outfitting office. Whether your company is small family run business or large Multinational Corporation great looking furnishings is something you cannot do away with. So buying quality office furniture is a task that every business has to endure sooner or later. 
 Many companies especially blue chip companies change their furnishing simply because they want redesign their office from time to time. Others leave it behind while relocating because the cost of moving is simply not worth it. This presents many small companies and startups with opportunity to buy used office furniture from the wholesale dealers. Contrary to the popular belief [USed Office furniture](http://www.matrixworksolutions.com/pre-owned-furniture/) is not at all dented or of cheap quality. Plenty of arguments can be offered in favor of used office furniture.
 ## 1.Save Money 
